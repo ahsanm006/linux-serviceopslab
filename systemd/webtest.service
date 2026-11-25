@@ -1,0 +1,13 @@
+[Unit]
+Description=Practice Python web server
+After=network.target
+
+[Service]
+User=userrr100
+WorkingDirectory=/home/userrr100/labs/webtest
+ExecStart=/usr/bin/python3 -m http.server 8000 --bind 127.0.0.1
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+
