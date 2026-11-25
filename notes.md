@@ -27,3 +27,7 @@ Nov 25 00:39:06 Ahsans-Notebook systemd[1]: webtest.service: Scheduled restart j
 Nov 25 00:39:06 Ahsans-Notebook systemd[1]: Started webtest.service - Practice Python web server.
 
 
+26-11 > tried breaking it on purpose by changing workingdir in code - received Active: failed (Result: exit-code)
+Process: 10966 ExecStart=/usr/bin/python3 -m http.server 8000 --bind 127.0.0.1 (code=exited, status=200/CHDIR)
+fixed and ran successfully afterward
+
