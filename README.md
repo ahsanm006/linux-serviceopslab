@@ -66,8 +66,10 @@ Then I checked it with `curl -I http://localhost:8000` and `ss -tlnp | grep 8000
 **What I saw:**
  
 ```
-[PASTE the Active: failed line and the status code from systemctl status webtest]
-[PASTE the matching line from journalctl -u webtest]
+Active: failed (Result: exit-code)
+(python3)[10966]: webtest.service: Changing to the requested working directory failed: No such file or directory
+systemd[1]: webtest.service: Main process exited, code=exited, status=200/CHDIR
+Nov 26 00:48:32 Ahsans-Notebook systemd[1]: webtest.service: Failed with result 'exit-code'
 ```
  
 **How I found it:** from `systemctl status` and `journalctl` only, without opening the file first.
