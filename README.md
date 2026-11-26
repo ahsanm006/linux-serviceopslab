@@ -1,10 +1,10 @@
-#Linux Service Operations Lab
+# Linux Service Operations Lab
 
 I'm in the process of learning DevOps and doing projects related to it.
 
 I took a Python webserver, turned it into a Linux service with systemd, broke it on purpose to lean how to find and fix problems. This was done on my Linux Mint (not on a VM); hence I only broke what I created.
 
-##What I Built
+## What I Built
 A small webserver called 'webtest' that:
 - servers a single 'index.html' page at 127.0.0.1:8000 (in my laptop)
 - ran as normal user + root
@@ -28,7 +28,7 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
-##What I Learned
+## What I Learned
 **A 404 and "connection refused" are different problems.**
 A 404 means the server is running and answered, but the file I asked for isn't there. "Connection refused" means nothing is listening on that port at all, so I should check whether the service is running before anything else.
  
